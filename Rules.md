@@ -1,3 +1,8 @@
+
+<img width="560" height="516" alt="7_Layers_OSI" src="https://github.com/user-attachments/assets/a958fef4-88a4-421c-b289-9a5b1fd72638" />
+
+
+
 The following rules are set to help govern and structure the Guilds. 
 
 - A Guildsperson can join any Guild in their country of citizenship.
