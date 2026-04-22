@@ -1,5 +1,5 @@
 # Who can Join
-A technology craftsperson can be any person who performs skilled labor on any one of the 7 layers of the Open Systems Interconnection model.
+A technology tradesperson can be any person who performs skilled labor on any one of the 7 layers of the Open Systems Interconnection model.
 
 <img width="560" height="516" alt="7_Layers_OSI" src="https://github.com/user-attachments/assets/a958fef4-88a4-421c-b289-9a5b1fd72638" />
 
