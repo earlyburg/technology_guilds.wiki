@@ -4,9 +4,9 @@ Creating a technology guild is easy and anyone can do it, provided they;
 
 2. Are a group of at least three Senior level technology craftspeople who agree to work together to embody and serve the [Three Guiding Principles](https://github.com/earlyburg/technology_guilds?tab=coc-ov-file).
 
-Step One: Gather resources.
-Step Two: Announce your guilds formation publicly.
-Step Three: Declare and Swear.
+* Step One: Gather resources.
+* Step Two: Announce your guilds formation publicly.
+* Step Three: Declare and Swear.
 
 
 1. Three people should come together and be of one mind that they will work together to strive to balance The Three Principles and to bring that perfection to their chosen technology trade disciplines. The three will agree to enter into Guild stewardship at the rank of Journeyperson. They will share what resources the Guild requires to be held in trust for their Guild by the Three Arch Masters of the Guild. The Journeypersons should strive to accumulate a deep supply of technical resources, so that if there was a cessation of supply, the Guild would continue to operate. The three Guild founders should choose an appropriate and striking name for their Guild that speaks to their essence. ie. The Esteemed Codesmiths Guild of Cayuga County, or The Pyramid Security Guild of New Jersey. Be stylish but honorable, as this name once established may last for hundreds of years. Designate a Guild Hall (even if it's just your home office to begin with), as a place for Guild members to connect and meet.
