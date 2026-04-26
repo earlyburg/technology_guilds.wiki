@@ -12,3 +12,5 @@ The following rules are set to help govern and structure the Guilds.
 - A Guildsperson can work for any entity they choose to, including those entities not recieving services from or affiliated with a Guild.
 - It takes at least 3 people to start a Technology Guild. They will serve as the Arch Masters until such a time as others can take their place.
 - No Guildmember or prospective Guildmember can join any Technology Guild as a Master.
+- All Guild private blockchain access will be limited to Guild Members in good standing.
+- A Guildsperson must always work hard to improve their craft.
