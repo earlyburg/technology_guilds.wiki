@@ -6,4 +6,4 @@ I swear to always strive to improve myself professionally, and to lead by exampl
 I swear will never use the knowledge and resources I gain through guild membership to the detriment of others.
 So say I without fear of reprisal, on this day and every day forward until my ending.
 
-Long live the Guild.
+**Long live the Guild.**
