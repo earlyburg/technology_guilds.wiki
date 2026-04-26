@@ -13,4 +13,4 @@ Creating a technology guild is easy and anyone can do it, provided they;
 
  2. The three Journeyperson Arch Masters will post a public announcement in a print edition newspaper announcing the formation of the Technology Guild. Announce who is forming the Guild what it's name is and what geographical area you will serve. Invite other exceptional people to join the Guild as an Apprentice for free. Be prepared to extend the scope of your Guilds influence by adding as many skilled craftspersons to it as possible.
 
- 3. Swear the Oath of Loyalty out loud in front of your fellow Guildmembers, afterward their name, Guildrank, and Guild will be entered into the Guild Blockchain record. 
+ 3. Swear the Oath of Loyalty out loud in front of your fellow Guildmembers, afterward their name, Guildrank, and Guild will be entered into the Guild (Private) Blockchain record. 
